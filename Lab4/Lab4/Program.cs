@@ -21,7 +21,7 @@
             var gift2 = new Request(RequestType.Pack);
             
             assembler.HandleRequest(gift1);
-            packer.HandleRequest(gift2);
+            assembler.HandleRequest(gift2);
 
             Console.WriteLine();
             
